@@ -1,14 +1,18 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=640x360
-https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://kool.to/live/play/3844916882
+https://ahmed-stream-proxy-wpbv.vercel.app/api/stream?url=http://foryou1.ddns.net/live/N48488484884095/747477474774095/504.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=640x52
+https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/3844916882
 #EXT-X-STREAM-INF:BANDWIDTH=1000000,RESOLUTION=800x480
-https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/602248654
-#EXT-X-STREAM-INF:BANDWIDTH=1400000,RESOLUTION=1282x728
-https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/399632183
+https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/25037110
+#EXT-X-STREAM-INF:BANDWIDTH=1000000,RESOLUTION=680x580
+https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/1847624602
 #EXT-X-STREAM-INF:BANDWIDTH=1400000,RESOLUTION=1280x720
-https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/2155997443
+https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/1110589244
+#EXT-X-STREAM-INF:BANDWIDTH=1400000,RESOLUTION=1288x728
+https://ahmed-stream-proxy-wpbv.vercel.app/api/stream?url=http://foryou1.ddns.net/live/N48488484884095/747477474774095/420.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=1920x1080
-https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/945510770 
-#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=1920x1080 h265
-https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/1056614008
+https://vavoo1.vercel.app/api/proxy?url=https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/512081022
+#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=1920x2800
+https://ahmed-stream-proxy-wpbv.vercel.app/api/stream?url=http://foryou1.ddns.net/live/N48488484884095/747477474774095/179508.m3u8
