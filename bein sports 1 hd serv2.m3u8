@@ -1,12 +1,7 @@
 
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=s1
-http://127.0.0.1:8080/proxy?url=https://chat.cfbu247.sbs/api/resolve-dlstream/91?src=cast 
-#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=s2
-http://127.0.0.1:8080/proxy?url=https://chat.cfbu247.sbs/api/resolve-dlstream/91?src=stream 
-#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=s3
-http://127.0.0.1:8080/proxy?url=https://chat.cfbu247.sbs/api/resolve-dlstream/91?src=4r
+
 #EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=s4
 http://127.0.0.1:8080/proxy?url=http://foryou1.ddns.net/live/N48488484884095/747477474774095/440.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=s5
